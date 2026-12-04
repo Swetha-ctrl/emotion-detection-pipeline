@@ -10,6 +10,11 @@ a Sentence Transformer classifier.
 - Handles sarcasm by checking it first, so sarcastic text isn't read literally.
 - Runs as a Flask API, with a batch mode that processes a CSV file.
 
+## Dataset
+12,159 labelled sentences across 9 emotions (love, surprise, sadness, fear,
+guilt, anger, joy, shame, disgust). Classes capped at 1,500 sentences each
+where available.
+
 ## Results
 Evaluated on ~1,000 online text samples.
 - Accuracy: YOUR NUMBER
