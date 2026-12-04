@@ -25,8 +25,8 @@ Python, Flask, scikit-learn, Transformers (RoBERTa), Sentence-Transformers, VADE
 
 ## How to run
 1. Install the libraries: `pip install -r requirements.txt`
-2. Start the API: `python app.py`  (use your real file name)
-3. For batch mode: `python batch.py input.csv`  (use your real file name)
+2. Start the API: `python app.py`  
+3. For batch mode: `python batch_processor.py tweet_emotions.csv emotions_balanced.csv`
 
 ## Limitations
 - WRITE ONE HONEST LIMITATION, e.g. tested on a small dataset.
