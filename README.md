@@ -26,11 +26,6 @@ Evaluated on a stratified 80/20 split of 12,159 labelled sentences
 These figures cover the Sentence Transformer centroid classifier only,
 not the full RoBERTa + VADER cascade.
 
-## Limitations
-- Nearest-centroid classification on `all-MiniLM-L6-v2` embeddings is a simple baseline.
-- Similar emotions (e.g. joy and love) overlap and are often confused.
-- Not evaluated on sarcasm-heavy text.
-
 ## Tech used
 Python, Flask, scikit-learn, Transformers (RoBERTa), Sentence-Transformers, VADER
 
@@ -40,4 +35,6 @@ Python, Flask, scikit-learn, Transformers (RoBERTa), Sentence-Transformers, VADE
 3. For batch mode: `python batch_processor.py tweet_emotions.csv emotions_balanced.csv`
 
 ## Limitations
-- WRITE ONE HONEST LIMITATION, e.g. tested on a small dataset.
+- Nearest-centroid classification on `all-MiniLM-L6-v2` embeddings is a simple baseline.
+- Similar emotions (e.g. joy and love) overlap and are often confused.
+- Not evaluated on sarcasm-heavy text.
