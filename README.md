@@ -16,9 +16,20 @@ guilt, anger, joy, shame, disgust). Classes capped at 1,500 sentences each
 where available.
 
 ## Results
-Evaluated on ~1,000 online text samples.
-- Accuracy: YOUR NUMBER
-- F1 score: YOUR NUMBER
+Evaluated on a stratified 80/20 split of 12,159 labelled sentences
+(9,727 train, 2,432 test) across 9 emotions.
+
+- Accuracy: 56.8% (chance level ≈ 11%)
+- Macro F1: 0.56
+- Best class: LOVE (F1 0.64). Weakest: FEAR (F1 0.37, recall 0.28).
+
+These figures cover the Sentence Transformer centroid classifier only,
+not the full RoBERTa + VADER cascade.
+
+## Limitations
+- Nearest-centroid classification on `all-MiniLM-L6-v2` embeddings is a simple baseline.
+- Similar emotions (e.g. joy and love) overlap and are often confused.
+- Not evaluated on sarcasm-heavy text.
 
 ## Tech used
 Python, Flask, scikit-learn, Transformers (RoBERTa), Sentence-Transformers, VADER
